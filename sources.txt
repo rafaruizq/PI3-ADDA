@@ -1,0 +1,12 @@
+c:\Users\Rafa\Desktop\2§ A¥O\ADDA (An lisis y dise¤o de datos y algoritmos)\2§ Cuatri\Projectos Eclipse\PI3_2526_PBase\src\module-info.java
+c:\Users\Rafa\Desktop\2§ A¥O\ADDA (An lisis y dise¤o de datos y algoritmos)\2§ Cuatri\Projectos Eclipse\PI3_2526_PBase\src\ejercicio1\Cromosoma1.java
+c:\Users\Rafa\Desktop\2§ A¥O\ADDA (An lisis y dise¤o de datos y algoritmos)\2§ Cuatri\Projectos Eclipse\PI3_2526_PBase\src\ejercicio1\Datos1.java
+c:\Users\Rafa\Desktop\2§ A¥O\ADDA (An lisis y dise¤o de datos y algoritmos)\2§ Cuatri\Projectos Eclipse\PI3_2526_PBase\src\ejercicio1\Solucion1.java
+c:\Users\Rafa\Desktop\2§ A¥O\ADDA (An lisis y dise¤o de datos y algoritmos)\2§ Cuatri\Projectos Eclipse\PI3_2526_PBase\src\ejercicio2\Datos2.java
+c:\Users\Rafa\Desktop\2§ A¥O\ADDA (An lisis y dise¤o de datos y algoritmos)\2§ Cuatri\Projectos Eclipse\PI3_2526_PBase\src\ejercicio2\Solucion2.java
+c:\Users\Rafa\Desktop\2§ A¥O\ADDA (An lisis y dise¤o de datos y algoritmos)\2§ Cuatri\Projectos Eclipse\PI3_2526_PBase\src\ejercicio3\Datos3.java
+c:\Users\Rafa\Desktop\2§ A¥O\ADDA (An lisis y dise¤o de datos y algoritmos)\2§ Cuatri\Projectos Eclipse\PI3_2526_PBase\src\ejercicio3\Solucion3.java
+c:\Users\Rafa\Desktop\2§ A¥O\ADDA (An lisis y dise¤o de datos y algoritmos)\2§ Cuatri\Projectos Eclipse\PI3_2526_PBase\src\ejercicio4\Datos4.java
+c:\Users\Rafa\Desktop\2§ A¥O\ADDA (An lisis y dise¤o de datos y algoritmos)\2§ Cuatri\Projectos Eclipse\PI3_2526_PBase\src\ejercicio4\Solucion4.java
+c:\Users\Rafa\Desktop\2§ A¥O\ADDA (An lisis y dise¤o de datos y algoritmos)\2§ Cuatri\Projectos Eclipse\PI3_2526_PBase\src\tests\ag\TestsE1.java
+c:\Users\Rafa\Desktop\2§ A¥O\ADDA (An lisis y dise¤o de datos y algoritmos)\2§ Cuatri\Projectos Eclipse\PI3_2526_PBase\src\tests\ple\TestsE1.java

@@ -1,0 +1,27 @@
+head section
+// Incluir los metodos necesarios:
+Integer getNumCandidatos()
+Integer getNumCualidades()
+Integer getPresupuestoMax()
+Integer getValoracion(Integer i)
+Double getSueldoMin(Integer i)
+Boolean getTieneCualidad(Integer i, Integer j)
+Boolean getSonIncompatibles(Integer i, Integer j)
+
+// Definir las constantes necesarias con algunos metodos anteriores, entre ellas:
+Integer n = getNumCandidatos()
+Integer m = getNumCualidades()
+Integer p = getPresupuestoMax()
+
+goal section
+// Decidir MAX/MIN y expresar como funcion lineal
+max sum(getValoracion(i) x[i], i in 0 .. n)
+
+constraints section
+// Seguir las restricciones del modelo y expresar como f. lineal
+sum(x[i], i in 0 .. n | getTieneCualidad(i, j)) >= 1, j in 0 .. m
+sum(getSueldoMin(i) x[i], i in 0 .. n) <= p
+x[i] + x[k] <= 1, i in 0 .. n, k in 0 .. n | getSonIncompatibles(i, k)
+
+bin
+x[i], i in 0 .. n 	
