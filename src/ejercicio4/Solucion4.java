@@ -2,6 +2,7 @@ package ejercicio4;
 
 import java.util.List;
 import java.util.stream.Collectors;
+import java.util.stream.IntStream;
 
 import us.lsi.common.List2;
 
@@ -21,14 +22,14 @@ public class Solucion4 {
         
     	camino = aux.stream().map(i -> Datos4.getVertex(i)+"")
         	.collect(Collectors.joining(" ->\n\t", "Recorrido:\n\t", ""));
-        	
-        totalTime = null; // TODO tiempo total empleado
+        	int n = ls.size();
+        totalTime = IntStream.range(0, n).mapToDouble(i -> Datos4.tiempo(ls.get(i), ls.get((i+1)%n))).sum(); // TODO tiempo total empleado
         avgTime = totalTime / Datos4.N;
         
-        totalEffort = null; // TODO esfuerzo total empleado
+        totalEffort = IntStream.range(0, n).mapToDouble(i -> Datos4.esfuerzo(ls.get(i), ls.get((i+1)%n))).sum(); // TODO esfuerzo total empleado
         avgEffort = totalEffort / Datos4.N;
         
-        monCons = null; // TODO Nº de lugares con monumento consecutivos a otro con monumento
+        monCons = (double) IntStream.range(0, n).filter(i -> Datos4.sonMonumentos(ls.get(i), ls.get((i+1)%n))).count(); // TODO Nº de lugares con monumento consecutivos a otro con monumento
      }
 
 	@Override

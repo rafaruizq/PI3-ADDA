@@ -45,7 +45,7 @@ public class Cromosoma1 implements BinaryData<Solucion1> {
 		}
 		err += AuxiliaryAg.distanceToLeZero(costs - Datos1.getPresupuestoMax());
 		err += AuxiliaryAg.distanceToEqZero((double) qlt.size() - Datos1.getNumCualidades());
-		err += AuxiliaryAg.distanceToLeZero(incomp); 
+		err += AuxiliaryAg.distanceToEqZero(incomp); 
 		return rating -100000*err;
 	}
 
